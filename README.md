@@ -1,1 +1,5 @@
-# teste2
+# Explicação sobre git
+## git
+> versionamento local
+## github
+> nuvem - rede social
